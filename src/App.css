@@ -1,0 +1,241 @@
+
+.app {
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.header h1 {
+  font-size: 36px;
+  color: #4f46e5;
+  margin-bottom: 8px;
+}
+
+.header p,
+.section-heading p,
+.timer-section > p {
+  color: #777;
+}
+
+.main-container {
+  max-width: 1000px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 25px;
+  align-items: start;
+}
+
+.todo-section,
+.timer-section {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.07);
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.section-heading h2,
+.timer-section h2 {
+  margin-bottom: 5px;
+}
+
+.task-count {
+  background: #eef2ff;
+  color: #4f46e5;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.input-box {
+  display: flex;
+  gap: 10px;
+}
+
+.input-box input {
+  flex: 1;
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.input-box button,
+.start-btn {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 16px;
+  cursor: pointer;
+}
+
+.filters,
+.timer-modes {
+  display: flex;
+  gap: 10px;
+  margin: 22px 0;
+}
+
+.filters button,
+.timer-modes button {
+  padding: 9px 15px;
+  border: none;
+  background: #f1f1f5;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.filters .selected,
+.timer-modes .selected {
+  background: #4f46e5;
+  color: white;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.task-item > input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  cursor: pointer;
+}
+
+.task-item span {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.task-actions {
+  display: flex;
+  gap: 7px;
+}
+
+.task-actions button {
+  border: none;
+  background: #eef2ff;
+  color: #4f46e5;
+  padding: 7px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.task-actions .delete-btn {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.edit-input {
+  flex: 1;
+  min-width: 0;
+  padding: 7px;
+}
+
+.empty-message {
+  text-align: center;
+  color: #999;
+  padding: 25px 0;
+}
+
+.timer-section {
+  text-align: center;
+}
+
+.timer-modes {
+  justify-content: center;
+}
+
+.timer-display {
+  font-size: 65px;
+  font-weight: bold;
+  color: #4f46e5;
+  margin: 25px 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.timer-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.start-btn,
+.reset-btn {
+  min-width: 100px;
+  padding: 12px 20px;
+  cursor: pointer;
+}
+
+.reset-btn {
+  background: #eee;
+  border: none;
+  border-radius: 8px;
+}
+
+.start-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.timer-note {
+  margin-top: 25px;
+  color: #777;
+}
+
+footer {
+  text-align: center;
+  margin-top: 45px;
+  color: #888;
+  font-size: 13px;
+}
+
+@media (max-width: 750px) {
+  .main-container {
+    grid-template-columns: 1fr;
+  }
+
+  .header h1 {
+    font-size: 29px;
+  }
+
+  .timer-display {
+    font-size: 55px;
+  }
+}
+
+@media (max-width: 420px) {
+  .input-box {
+    flex-direction: column;
+  }
+
+  .task-item {
+    flex-wrap: wrap;
+  }
+
+  .task-actions {
+    margin-left: 27px;
+  }
+}
